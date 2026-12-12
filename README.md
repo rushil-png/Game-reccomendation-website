@@ -1,4 +1,4 @@
-Game Review Site
+# Game Recommendation Site
 A web app for browsing, reviewing, and tracking games. Built with Node.js, Express, EJS, and SQLite.
 
 Setup
